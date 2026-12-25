@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form onsubmit="event.preventDefault();alert('Registration submitted successfully!');">
+  <h1>Registration Form</h1>
+  <label for="name">Full Name</label><input id="name" type="text" required>
+  <label for="email">Email</label><input id="email" type="email" required>
+  <label for="phone">Phone Number</label><input id="phone" type="tel" required>
+  <label for="gender">Gender</label><select id="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select>
+  <label for="course">Course</label><select id="course" required><option value="">Select course</option><option>Web Design</option><option>Computer Programming</option><option>Graphic Design</option></select>
+  <label for="address">Address</label><textarea id="address" rows="3"></textarea>
+  <button type="submit">Register</button>
+</form></body></html>
