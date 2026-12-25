@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;background:#e0f2fe;padding:25px}
+    form{max-width:520px;margin:auto;background:white;padding:25px;border-radius:12px;box-shadow:0 5px 18px #0001}
+    h1{text-align:center;color:#0369a1}label{display:block;margin:12px 0 5px}
+    input,select,textarea{width:100%;padding:10px;border:1px solid #94a3b8;border-radius:6px}
+    button{margin-top:18px;background:#0284c7;color:white;border:0;padding:11px 20px;border-radius:6px;cursor:pointer}
+    button:hover{background:#0369a1}
