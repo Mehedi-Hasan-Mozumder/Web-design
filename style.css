@@ -1,8 +1,0 @@
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif}
-    nav{background:#172554;padding:0 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
-    .logo{color:white;font-size:22px;font-weight:bold;padding:18px 0}
-    nav ul{list-style:none;display:flex;gap:8px;margin:0;padding:0}
-    nav a{display:block;color:white;text-decoration:none;padding:20px 14px}
-    nav a:hover{background:#2563eb;border-radius:5px}
-    main{padding:55px 8%;text-align:center}
-    @media(max-width:600px){nav{display:block;text-align:center}nav ul{justify-content:center;flex-wrap:wrap}nav a{padding:12px}}
